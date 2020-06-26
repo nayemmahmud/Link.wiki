@@ -1,0 +1,1 @@
+© Copyright 2020. All Rights Reserved. <a href="https://www.itekattor.com/" target="_blank" rel="noopener">Web Designed</a> &amp; Developed by <a href="https://www.nayemmahmud.com/" target="_blank" rel="noopener">Nayem Mahmud</a>
